@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Bell, Languages } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Apna Rozgaar",
+  title: "Backspace",
   description:
     "A simple employment finder to connect you with verified job opportunities.",
 };
@@ -39,7 +39,7 @@ export default function RootLayout({
               <Link href="/" className="flex items-center gap-2">
                 <Icons.logo className="h-7 w-7 text-primary" />
                 <span className="font-headline text-xl font-extrabold tracking-tight text-foreground">
-                  Apna Rozgaar
+                  Backspace
                 </span>
               </Link>
               <div className="flex items-center gap-2">
