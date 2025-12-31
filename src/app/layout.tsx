@@ -8,9 +8,9 @@ import { Button } from "@/components/ui/button";
 import { Bell, Languages } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "EmpowerHub",
+  title: "Apna Rozgaar",
   description:
-    "A mission-driven super app to uplift underprivileged women by connecting them to verified job opportunities, offering micro-donations, learning modules, and real-time safety tools.",
+    "A simple employment finder to connect you with verified job opportunities.",
 };
 
 export default function RootLayout({
@@ -39,7 +39,7 @@ export default function RootLayout({
               <Link href="/" className="flex items-center gap-2">
                 <Icons.logo className="h-7 w-7 text-primary" />
                 <span className="font-headline text-xl font-extrabold tracking-tight text-foreground">
-                  EmpowerHub
+                  Apna Rozgaar
                 </span>
               </Link>
               <div className="flex items-center gap-2">

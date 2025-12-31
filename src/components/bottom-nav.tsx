@@ -2,15 +2,13 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Home, Briefcase, GraduationCap, Heart, Shield } from "lucide-react";
+import { Home, Briefcase, User } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const navItems = [
   { href: "/", label: "Home", icon: Home },
   { href: "/jobs", label: "Jobs", icon: Briefcase },
-  { href: "/learn", label: "Learn", icon: GraduationCap },
-  { href: "/support", label: "Support", icon: Heart },
-  { href: "/safety", label: "Safety", icon: Shield },
+  { href: "/profile", label: "Profile", icon: User },
 ];
 
 export function BottomNav() {
