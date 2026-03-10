@@ -6,7 +6,7 @@ The app emphasizes employment access, safety awareness, and skill growth, withou
 
 🚀 What It Does
 
-Back Space acts as a trusted job finder ecosystem, combining:
+Back Space  acts as a trusted job finder ecosystem, combining:
 
 Smart job discovery
 
